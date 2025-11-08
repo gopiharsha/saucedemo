@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Suite">
+
+<listeners>
+<listener class-name="Listeners.listeners"/>
+</listeners>
+
+	<test thread-count="5" name="chromeTest">
+		<parameter name="browsers" value="chrome" />
+		<classes>
+			<class name="excelreader.driversetup"/>
+			<class name="excelreader.login"/>
+			<class name="excelreader.addingcart"/>
+			<class name="excelreader.writingcheckout"/>
+		</classes>
+	</test> <!--
+	
+	
+	Test -->
+	<test thread-count="5" name="edgetest">
+	<parameter name="browsers" value="edge"/>
+	<classes>
+	<class name="excelreader.driversetup"/>
+			<class name="excelreader.login"/>
+			<class name="excelreader.addingcart"/>
+			<class name="excelreader.writingcheckout"/>
+	</classes>
+	</test>
+</suite> <!--
+Suite -->
